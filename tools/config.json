@@ -1,0 +1,33 @@
+{
+ "n": 4829,
+ "name": "Embroidery & Lace Curator",
+ "function": "embroidery & lace curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb86c",
+ "layout": "vitrine",
+ "port": 48290,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (motifs and stitches)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"36\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"6\"/><path d=\"M60 34 q14 13 0 26 q-14 -13 0 -26 M60 60 q14 13 0 26 q-14 -13 0 -26 M34 60 q13 -14 26 0 q-13 14 -26 0 M60 60 q13 -14 26 0 q-13 14 -26 0\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"4\"/></svg>"
+}
